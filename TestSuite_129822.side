@@ -1,0 +1,277 @@
+{
+  "id": "12982200-0000-4000-8000-000000000001",
+  "version": "2.0",
+  "name": "TestSuite_129822",
+  "url": "https://papergames.io",
+  "tests": [
+    {
+      "id": "12982200-0001-4000-8000-000000000001",
+      "name": "UserStoryTest1",
+      "commands": [
+        {
+          "id": "us1-cmd-1",
+          "comment": "Abrir a página principal do jogo Batalha Naval no PaperGames.io",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us1-cmd-2",
+          "comment": "Definir tamanho da janela do navegador",
+          "command": "setWindowSize",
+          "target": "1920x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us1-cmd-3",
+          "comment": "Aceitar o aviso de consentimento de cookies",
+          "command": "click",
+          "target": "css=button.fc-cta-consent",
+          "targets": [
+            ["css=button.fc-cta-consent", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us1-cmd-4",
+          "comment": "Clicar no botão Play vs robot para abrir o diálogo de nickname",
+          "command": "click",
+          "target": "xpath=//button[contains(., 'Play vs robot')]",
+          "targets": [
+            ["xpath=//button[contains(., 'Play vs robot')]", "xpath:innerText"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us1-cmd-5",
+          "comment": "Introduzir o nickname Player129822 no campo de texto",
+          "command": "type",
+          "target": "css=input[placeholder='Nickname']",
+          "targets": [
+            ["css=input[placeholder='Nickname']", "css:finder"]
+          ],
+          "value": "Player129822"
+        },
+        {
+          "id": "us1-cmd-6",
+          "comment": "Clicar no botão Continue para confirmar o nickname e entrar na partida",
+          "command": "click",
+          "target": "xpath=//button[contains(., 'Continue')]",
+          "targets": [
+            ["xpath=//button[contains(., 'Continue')]", "xpath:innerText"]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "12982200-0002-4000-8000-000000000002",
+      "name": "UserStoryTest2",
+      "commands": [
+        {
+          "id": "us2-cmd-1",
+          "comment": "Abrir a página principal do jogo Batalha Naval no PaperGames.io",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us2-cmd-2",
+          "comment": "Definir tamanho da janela do navegador",
+          "command": "setWindowSize",
+          "target": "1920x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us2-cmd-3",
+          "comment": "Aceitar o aviso de consentimento de cookies",
+          "command": "click",
+          "target": "css=button.fc-cta-consent",
+          "targets": [
+            ["css=button.fc-cta-consent", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us2-cmd-4",
+          "comment": "Verificar o título principal da página Battleship Online",
+          "command": "assertElementPresent",
+          "target": "css=h1",
+          "targets": [
+            ["css=h1", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us2-cmd-5",
+          "comment": "Consultar a secção de regras do jogo (Rules of Battleship game online)",
+          "command": "assertElementPresent",
+          "target": "xpath=//h2[contains(., 'Rules of Battleship game online')]",
+          "targets": [
+            ["xpath=//h2[contains(., 'Rules of Battleship game online')]", "xpath:innerText"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us2-cmd-6",
+          "comment": "Verificar as subsecções de presentes (Gifts) e armas especiais (Weapons)",
+          "command": "assertElementPresent",
+          "target": "xpath=//h3[contains(., 'Weapons')]",
+          "targets": [
+            ["xpath=//h3[contains(., 'Weapons')]", "xpath:innerText"]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "12982200-0003-4000-8000-000000000003",
+      "name": "UserStoryTest3",
+      "commands": [
+        {
+          "id": "us3-cmd-1",
+          "comment": "Abrir a página principal do jogo Batalha Naval no PaperGames.io em inglês",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us3-cmd-2",
+          "comment": "Definir tamanho da janela do navegador",
+          "command": "setWindowSize",
+          "target": "1920x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us3-cmd-3",
+          "comment": "Aceitar o aviso de consentimento de cookies",
+          "command": "click",
+          "target": "css=button.fc-cta-consent",
+          "targets": [
+            ["css=button.fc-cta-consent", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us3-cmd-4",
+          "comment": "Abrir o painel de definições (Settings)",
+          "command": "click",
+          "target": "css=button[mattooltip='Settings']",
+          "targets": [
+            ["css=button[mattooltip='Settings']", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us3-cmd-5",
+          "comment": "Abrir o seletor de idioma (Language) nas definições",
+          "command": "click",
+          "target": "css=.cdk-overlay-pane button.mat-mdc-menu-trigger",
+          "targets": [
+            ["css=.cdk-overlay-pane button.mat-mdc-menu-trigger", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us3-cmd-6",
+          "comment": "Selecionar o idioma Português no menu de idiomas",
+          "command": "click",
+          "target": "xpath=//div[contains(@class,'mat-mdc-menu-content')]//*[contains(., 'Português')]",
+          "targets": [
+            ["xpath=//div[contains(@class,'mat-mdc-menu-content')]//*[contains(., 'Português')]", "xpath:innerText"]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "12982200-0005-4000-8000-000000000005",
+      "name": "UserStoryTest5",
+      "commands": [
+        {
+          "id": "us5-cmd-1",
+          "comment": "Abrir a página principal do jogo Batalha Naval no PaperGames.io",
+          "command": "open",
+          "target": "/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us5-cmd-2",
+          "comment": "Definir tamanho da janela do navegador",
+          "command": "setWindowSize",
+          "target": "1920x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "us5-cmd-3",
+          "comment": "Aceitar o aviso de consentimento de cookies",
+          "command": "click",
+          "target": "css=button.fc-cta-consent",
+          "targets": [
+            ["css=button.fc-cta-consent", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us5-cmd-4",
+          "comment": "Abrir o painel de definições (Settings)",
+          "command": "click",
+          "target": "css=button[mattooltip='Settings']",
+          "targets": [
+            ["css=button[mattooltip='Settings']", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us5-cmd-5",
+          "comment": "Desativar o modo escuro clicando no interruptor Dark mode",
+          "command": "click",
+          "target": "id=settings-dark-mode-button",
+          "targets": [
+            ["id=settings-dark-mode-button", "id"],
+            ["css=#settings-dark-mode-button", "css:finder"]
+          ],
+          "value": ""
+        },
+        {
+          "id": "us5-cmd-6",
+          "comment": "Reativar o modo escuro clicando novamente no interruptor Dark mode",
+          "command": "click",
+          "target": "id=settings-dark-mode-button",
+          "targets": [
+            ["id=settings-dark-mode-button", "id"],
+            ["css=#settings-dark-mode-button", "css:finder"]
+          ],
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "12982200-suite-4000-8000-000000000001",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "12982200-0001-4000-8000-000000000001",
+        "12982200-0002-4000-8000-000000000002",
+        "12982200-0003-4000-8000-000000000003",
+        "12982200-0005-4000-8000-000000000005"
+      ]
+    }
+  ],
+  "urls": [
+    "https://papergames.io"
+  ],
+  "plugins": []
+}
