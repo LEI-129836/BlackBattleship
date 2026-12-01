@@ -22,22 +22,22 @@ Projeto desenvolvido no âmbito da **Ficha Laboratorial nº 5** de **Engenharia 
 *Product Backlog* (Scrum *User Stories* numeradas) do jogo de batalha naval online [PaperGames.io — Battleship](https://papergames.io/en/battleship):
 
 1. **US1 — Definir *nickname*:** Como utilizador, quero introduzir e guardar um *nickname* antes de iniciar uma partida, para ser identificado durante os jogos e classificações.
-2. **US2 — Consultar regras e instruções:** Como novo jogador, quero consultar as instruções na página principal, para compreender as regras, a dimensão do tabuleiro e a frota desta versão do jogo.
+2. **US2 — Consultar regras e instruções:** Como novo jogador, quero consultar as instruções na página principal, para compreender as regras do PaperGames.io (grelha 10×10, 5 navios de tamanhos 5, 4, 3, 3 e 2, e armas especiais).
 3. **US3 — Alterar idioma:** Como utilizador, quero alterar o idioma da interface, para navegar nos menus e jogar na língua da minha preferência.
 4. **US4 — Controlar som:** Como jogador, quero ativar ou desativar os efeitos sonoros, para jogar com ou sem áudio conforme a minha preferência.
-5. **US5 — Jogar contra robot:** Como jogador, quero iniciar uma partida contra um robot, para poder jogar sozinho e praticar a qualquer momento.
-6. **US6 — Escolher dificuldade do robot:** Como jogador, quero selecionar o nível de dificuldade do robot (quando disponível), para adaptar o desafio à minha experiência.
-7. **US7 — Criar link de convite para amigo:** Como jogador, quero criar uma partida privada e gerar um link partilhável, para convidar outro colega a jogar contra mim.
+5. **US5 — Alternar tema visual (*Dark Mode*):** Como utilizador, quero alternar entre o modo claro e o modo escuro da interface, para melhorar o conforto visual durante o jogo.
+6. **US6 — Jogar contra robot:** Como jogador, quero selecionar o modo *Play vs Robot*, para iniciar uma partida individual contra a inteligência artificial e praticar a qualquer momento.
+7. **US7 — Criar link de convite para amigo:** Como jogador, quero selecionar *Play with a friend* e gerar um link partilhável, para convidar outro colega a jogar contra mim sem necessidade de registo obrigatório.
 8. **US8 — Entrar por link de convite:** Como jogador convidado, quero abrir o link recebido de um colega, para entrar diretamente na mesma sala de jogo.
-9. **US9 — Jogar contra adversário aleatório:** Como jogador, quero procurar um adversário aleatório online, para iniciar uma partida rápida sem precisar de convidar alguém.
-10. **US10 — Colocar navios manualmente:** Como jogador, quero colocar cada navio manualmente nas células do meu tabuleiro, para definir a minha estratégia defensiva antes da partida.
-11. **US11 — Rodar navios:** Como jogador, quero rodar a orientação de um navio entre horizontal e vertical, para ajustar o seu posicionamento no tabuleiro.
-12. **US12 — Colocar navios aleatoriamente:** Como jogador, quero utilizar a opção de colocação aleatória, para distribuir rapidamente toda a frota de forma válida.
-13. **US13 — Limpar ou repor o tabuleiro:** Como jogador, quero limpar/repor a posição atual dos navios durante a preparação, para reorganizar a frota do zero.
-14. **US14 — Confirmar frota e iniciar batalha:** Como jogador, quero confirmar que estou pronto após colocar todos os navios, para começar a fase de combate.
-15. **US15 — Disparar sobre o tabuleiro adversário:** Como jogador no meu turno, quero selecionar uma célula ainda não explorada do tabuleiro inimigo, para tentar atingir um navio adversário e ver se foi água ou acerto.
-16. **US16 — Acompanhar navios afundados:** Como jogador, quero ver claramente quando um navio é completamente afundado e quantos navios restam, para acompanhar o progresso da partida.
-17. **US17 — Acompanhar turnos e temporizador:** Como jogador, quero ver um indicador claro de quem tem a vez de jogar, para saber quando posso disparar e quando devo aguardar o adversário.
-18. **US18 — Desistir ou pedir desforra:** Como jogador, quero poder abandonar uma partida em curso ou iniciar uma nova partida no ecrã final, para gerir facilmente as minhas sessões de jogo.
-19. **US19 — Consultar campeonatos:** Como jogador, quero aceder à secção de campeonatos/torneios, para consultar torneios disponíveis, regras e classificações.
-20. **US20 — Criar ou inscrever-se num campeonato:** Como jogador, quero criar um novo campeonato ou inscrever-me num campeonato existente, para competir com vários jogadores.
+9. **US9 — Jogar online contra adversário aleatório:** Como jogador, quero selecionar *Play online*, para ser emparelhado automaticamente com um adversário aleatório.
+10. **US10 — Visualizar posicionamento automático da frota:** Como jogador, quero ver a minha frota de 5 navios (5, 4, 3, 3 e 2 células) posicionada automaticamente na grelha 10×10 no início da partida, para começar a jogar imediatamente.
+11. **US11 — Disparar míssil simples sobre o tabuleiro adversário:** Como jogador no meu turno, quero clicar numa célula ainda não explorada do tabuleiro inimigo, para tentar atingir um navio adversário e ver o feedback visual de água (*splash*) ou acerto (*fire*).
+12. **US12 — Beneficiar de turno extra ao acertar:** Como jogador, quero receber automaticamente uma jogada adicional sempre que acerto num navio adversário, para poder continuar o ataque de acordo com as regras do jogo.
+13. **US13 — Recolher presentes (*Gifts*) no tabuleiro:** Como jogador, quero disparar sobre os presentes que surgem no tabuleiro durante a partida, para desbloquear armas especiais no meu arsenal.
+14. **US14 — Utilizar armas especiais (*Big Missile*, *Missile Rain*, *Nuclear Missile*):** Como jogador, quero selecionar e disparar uma arma especial desbloqueada, para atingir múltiplas células do tabuleiro adversário numa única jogada.
+15. **US15 — Acompanhar navios afundados e condição de vitória:** Como jogador, quero ver claramente quando um navio é completamente afundado e quantos navios restam, para acompanhar o progresso até afundar toda a frota adversária.
+16. **US16 — Enviar emojis ou mensagens de chat na partida:** Como jogador, quero enviar reações/emojis ou mensagens no chat durante o jogo, para interagir com o meu adversário.
+17. **US17 — Abandonar partida ou jogar novamente:** Como jogador, quero poder desistir de uma partida em curso ou iniciar uma nova partida no ecrã final, para gerir facilmente as minhas sessões de jogo.
+18. **US18 — Consultar classificações e ranking global (*Leaderboard* / *Ranka*):** Como jogador, quero consultar a tabela de classificações diária e global (pontos ELO), para comparar o meu desempenho com o de outros jogadores.
+19. **US19 — Consultar torneios diários e campeonatos:** Como jogador competitivo, quero aceder à secção de torneios/campeonatos do PaperGames.io, para consultar eventos ativos, formatos e classificações.
+20. **US20 — Criar ou participar num torneio privado:** Como organizador ou participante, quero criar um torneio privado (ex.: eliminação direta, dupla eliminação, *round robin* ou *leaderboard*) e partilhar o link de convite, para organizar campeonatos com colegas.
