@@ -41,3 +41,20 @@ Projeto desenvolvido no âmbito da **Ficha Laboratorial nº 5** de **Engenharia 
 18. **US18 — Consultar classificações e ranking global (*Leaderboard* / *Ranka*):** Como jogador, quero consultar a tabela de classificações diária e global (pontos ELO), para comparar o meu desempenho com o de outros jogadores.
 19. **US19 — Consultar torneios diários e campeonatos:** Como jogador competitivo, quero aceder à secção de torneios/campeonatos do PaperGames.io, para consultar eventos ativos, formatos e classificações.
 20. **US20 — Criar ou participar num torneio privado:** Como organizador ou participante, quero criar um torneio privado (ex.: eliminação direta, dupla eliminação, *round robin* ou *leaderboard*) e partilhar o link de convite, para organizar campeonatos com colegas.
+
+
+### Comparação entre Selenium e Selenide — LEI-129836
+
+Na implementação dos testes relativos à partida contra robot e interação com o tabuleiro, verificaram-se as seguintes diferenças:
+
+| Selenium WebDriver | Selenide |
+|---|---|
+| Gestão explícita do WebDriver | Gestão simplificada do navegador |
+| Esperas através de WebDriverWait | Esperas automáticas através de shouldBe e shouldHave |
+| Elementos WebElement | Elementos SelenideElement |
+| Verificações maioritariamente através de JUnit | Verificações através de JUnit e condições Selenide |
+| Maior quantidade de código para determinadas interações | Código mais conciso para as mesmas interações |
+
+Ambas as implementações utilizam o padrão Page Object Model. Na implementação Selenide foi também aplicada a Page Factory através da anotação @FindBy e do método page().
+
+A integração com Allure Report permite consultar os resultados dos testes e facilita a identificação de falhas durante a sua execução.
