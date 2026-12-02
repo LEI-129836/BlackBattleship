@@ -364,6 +364,120 @@
           "value": "RANKA"
         }
       ]
+    },
+    {
+      "id": "99a70b23-5301-4f71-b7b8-aa4e112f84d4",
+      "name": "UserStoryTest19",
+      "commands": [
+        {
+          "id": "b4afdd9a-e6d2-4aec-a9e9-cadce0d1fadb",
+          "comment": "Abri a página do jogo",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d0d2106d-9689-4a4c-8123-4d090abd491c",
+          "comment": "Defini o tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1280x1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e3cab7f3-bb9d-403c-95f3-4630a50f5558",
+          "comment": "Esperei até 10 s pelo banner de cookies (se existir)",
+          "command": "executeAsyncScript",
+          "target": "const done = arguments[arguments.length - 1]; let tentativas = 0; const timer = setInterval(() => { const banner = document.querySelector('.fc-cta-consent'); if (banner !== null || ++tentativas >= 20) { clearInterval(timer); done(banner !== null); } }, 500);",
+          "targets": [],
+          "value": "temCookies"
+        },
+        {
+          "id": "01c6b4fd-6ba9-481a-ae69-d86e2c0e23d5",
+          "comment": "Se o banner de cookies apareceu",
+          "command": "if",
+          "target": "${temCookies} === true",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "028f89f2-2cf7-4481-a4a1-b043c24d9d9d",
+          "comment": "Aceitei os cookies",
+          "command": "click",
+          "target": "css=.fc-cta-consent > .fc-button-label",
+          "targets": [
+            [
+              "css=.fc-cta-consent > .fc-button-label",
+              "css:finder"
+            ],
+            [
+              "xpath=//p[contains(.,'Consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "f4a2e9a0-393a-4c20-93e8-1731a9265153",
+          "comment": "Fim da aceitação dos cookies",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1e165116-5f60-4477-93b3-47a30719ec09",
+          "comment": "Abri o torneio diário (See all)",
+          "command": "click",
+          "target": "xpath=//a[contains(.,'See all')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'See all')]",
+              "xpath:innerText"
+            ],
+            [
+              "css=.btn-link[href^='/en/t/']",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "1a452379-25d2-41de-b573-c99498c07e3c",
+          "comment": "Esperei que o nome do torneio diário seja apresentado",
+          "command": "waitForElementVisible",
+          "target": "css=h1.tvh__name",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "8151b661-cd57-414b-8b05-770fc2bba0cc",
+          "comment": "Abri o separador Matches (partidas do torneio)",
+          "command": "click",
+          "target": "xpath=//a[contains(@class,'mdc-tab') and contains(.,'Matches')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'Matches')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "2d77e35e-e835-4509-813d-6192b8a1a786",
+          "comment": "Abri o separador Participants (participantes do torneio)",
+          "command": "click",
+          "target": "xpath=//a[contains(@class,'mdc-tab') and contains(.,'Participants')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'Participants')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        }
+      ]
     }
   ],
   "suites": [
@@ -375,7 +489,8 @@
       "timeout": 300,
       "tests": [
         "77efefe7-bcb4-4439-8074-8f6ea3fcf485",
-        "7006bccf-0f0e-442f-883a-7ebaf7b11b19"
+        "7006bccf-0f0e-442f-883a-7ebaf7b11b19",
+        "99a70b23-5301-4f71-b7b8-aa4e112f84d4"
       ]
     }
   ],
