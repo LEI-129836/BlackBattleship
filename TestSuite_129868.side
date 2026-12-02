@@ -478,6 +478,131 @@
           "value": ""
         }
       ]
+    },
+    {
+      "id": "d74d746b-54d0-4718-9d28-53322619b323",
+      "name": "UserStoryTest20",
+      "commands": [
+        {
+          "id": "1fbd274e-0076-403d-9c5e-b9e0d09ccc96",
+          "comment": "Abri a página do jogo",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7a59d6f9-5465-47b6-b61a-2e774b9e299e",
+          "comment": "Defini o tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1280x1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c24bb8aa-38df-4051-abdb-99787476d01b",
+          "comment": "Esperei até 10 s pelo banner de cookies (se existir)",
+          "command": "executeAsyncScript",
+          "target": "const done = arguments[arguments.length - 1]; let tentativas = 0; const timer = setInterval(() => { const banner = document.querySelector('.fc-cta-consent'); if (banner !== null || ++tentativas >= 20) { clearInterval(timer); done(banner !== null); } }, 500);",
+          "targets": [],
+          "value": "temCookies"
+        },
+        {
+          "id": "1e6c506a-c603-48da-af3d-271c3ba694c0",
+          "comment": "Se o banner de cookies apareceu",
+          "command": "if",
+          "target": "${temCookies} === true",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "0aa43d54-0c16-4b4c-94e1-aeeb3a27f19d",
+          "comment": "Aceitei os cookies",
+          "command": "click",
+          "target": "css=.fc-cta-consent > .fc-button-label",
+          "targets": [
+            [
+              "css=.fc-cta-consent > .fc-button-label",
+              "css:finder"
+            ],
+            [
+              "xpath=//p[contains(.,'Consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "f0f0e06f-78b3-4987-9897-e9a054fd8057",
+          "comment": "Fim da aceitação dos cookies",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c599c57d-de67-43c7-9e1e-e1fd1fa71c6f",
+          "comment": "Cliquei em Create tournament",
+          "command": "click",
+          "target": "xpath=//a[contains(.,'Create tournament') and contains(@href,'game=Battleships')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'Create tournament') and contains(@href,'game=Battleships')]",
+              "xpath:innerText"
+            ],
+            [
+              "css=a[href='/en/t/create-tournament?game=Battleships']",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "9cdd9ede-eb6c-4274-920a-bc317cd558e4",
+          "comment": "Esperei que o campo do nome do torneio fique editável",
+          "command": "waitForElementEditable",
+          "target": "id=tf-name",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "508cd7c3-750d-4583-864f-d9d1d1298754",
+          "comment": "Introduzi o nome do torneio privado",
+          "command": "executeScript",
+          "target": "const e = document.querySelector('#tf-name'); e.focus(); e.value = 'Torneio ES 129868'; e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })); return e.value",
+          "targets": [],
+          "value": "valorEscrito"
+        },
+        {
+          "id": "864907a7-661f-4797-9bb6-254510d0bb83",
+          "comment": "Verifiquei que o texto ficou no campo",
+          "command": "assert",
+          "target": "valorEscrito",
+          "targets": [],
+          "value": "Torneio ES 129868"
+        },
+        {
+          "id": "387666c8-b9c8-4eb9-8088-27f244b2109e",
+          "comment": "Escolhi o formato Bracket (eliminatórias)",
+          "command": "click",
+          "target": "xpath=//input[@value='bracket']/ancestor::label",
+          "targets": [
+            [
+              "xpath=//label[contains(.,'Bracket')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "36711653-e9fb-4ff4-a5a8-96db17cf99b0",
+          "comment": "Verifiquei que o botão Create and share está disponível (não submetido para não criar um torneio real)",
+          "command": "verifyElementPresent",
+          "target": "xpath=//button[contains(.,'Create and share')]",
+          "targets": [],
+          "value": ""
+        }
+      ]
     }
   ],
   "suites": [
@@ -490,7 +615,8 @@
       "tests": [
         "77efefe7-bcb4-4439-8074-8f6ea3fcf485",
         "7006bccf-0f0e-442f-883a-7ebaf7b11b19",
-        "99a70b23-5301-4f71-b7b8-aa4e112f84d4"
+        "99a70b23-5301-4f71-b7b8-aa4e112f84d4",
+        "d74d746b-54d0-4718-9d28-53322619b323"
       ]
     }
   ],
