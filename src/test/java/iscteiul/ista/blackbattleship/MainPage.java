@@ -1,5 +1,4 @@
 package iscteiul.ista.blackbattleship;
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -18,6 +17,22 @@ public class MainPage {
 
     @FindBy(css = "[data-test='site-header-search-action']")
     public WebElement searchButton;
+
+    /** Campo de pesquisa (no popup do cabeçalho e na página de resultados). */
+    @FindBy(css = "input[data-test='input__inner']")
+    public WebElement searchField;
+
+    /** Botão que submete a pesquisa e abre a página de resultados. */
+    @FindBy(css = "button[data-test='full-search-button']")
+    public WebElement fullSearchButton;
+
+    /** Submenu que abre ao clicar num item do menu principal. */
+    @FindBy(css = "div[data-test='main-submenu']")
+    public WebElement menuPopup;
+
+    /** Título principal (h1) da página atual. */
+    @FindBy(css = "h1")
+    public WebElement pageHeading;
 
     @FindBy(css = "button[class='ch2-btn ch2-allow-all-btn ch2-btn-primary']")
     public WebElement cookieAllowButton;
