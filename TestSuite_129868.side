@@ -243,6 +243,127 @@
           "value": ""
         }
       ]
+    },
+    {
+      "id": "7006bccf-0f0e-442f-883a-7ebaf7b11b19",
+      "name": "UserStoryTest18",
+      "commands": [
+        {
+          "id": "d4203354-09cd-403e-b77d-ede55aba3fe6",
+          "comment": "Abri a página do jogo",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "aa839576-a69c-4b6f-8c28-c77539180ffc",
+          "comment": "Defini o tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1280x1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "27bed1ef-a4fa-4209-a7c4-c0d44e88af27",
+          "comment": "Esperei até 10 s pelo banner de cookies (se existir)",
+          "command": "executeAsyncScript",
+          "target": "const done = arguments[arguments.length - 1]; let tentativas = 0; const timer = setInterval(() => { const banner = document.querySelector('.fc-cta-consent'); if (banner !== null || ++tentativas >= 20) { clearInterval(timer); done(banner !== null); } }, 500);",
+          "targets": [],
+          "value": "temCookies"
+        },
+        {
+          "id": "87dc8d26-9822-4916-a1be-dbaa496c4512",
+          "comment": "Se o banner de cookies apareceu",
+          "command": "if",
+          "target": "${temCookies} === true",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "318e7b57-46e2-4fc7-ae86-b98f8287fabe",
+          "comment": "Aceitei os cookies",
+          "command": "click",
+          "target": "css=.fc-cta-consent > .fc-button-label",
+          "targets": [
+            [
+              "css=.fc-cta-consent > .fc-button-label",
+              "css:finder"
+            ],
+            [
+              "xpath=//p[contains(.,'Consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "cc9806a0-dbd0-4211-87d3-ce1ad0bc573e",
+          "comment": "Fim da aceitação dos cookies",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "21f08ad7-99f2-4a54-a926-89c4635435f2",
+          "comment": "Abri a classificação diária completa (See all)",
+          "command": "click",
+          "target": "xpath=//a[contains(.,'See all')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'See all')]",
+              "xpath:innerText"
+            ],
+            [
+              "css=.btn-link[href^='/en/t/']",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "f546e814-d219-433d-a5aa-aa7e62cc6ec6",
+          "comment": "Esperei que a tabela de classificação diária seja apresentada",
+          "command": "waitForElementVisible",
+          "target": "css=table",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "0f1121c9-bfc5-44d1-b80e-4d797b1df6f1",
+          "comment": "Voltei à página do jogo",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "a13a7c2a-cf89-4958-bb42-427b6c34087f",
+          "comment": "Cliquei em Learn more no cartão RANKA para abrir o ranking global",
+          "command": "click",
+          "target": "xpath=//a[contains(.,'Learn more') and contains(@href,'ranka')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'Learn more') and contains(@href,'ranka')]",
+              "xpath:innerText"
+            ],
+            [
+              "css=a[href='/en/blog/ranka'].fw-normal",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "5bf36862-7072-41b4-b753-4d814d4811d4",
+          "comment": "Verifiquei o título RANKA da página do ranking global",
+          "command": "verifyText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "RANKA"
+        }
+      ]
     }
   ],
   "suites": [
@@ -253,7 +374,8 @@
       "parallel": false,
       "timeout": 300,
       "tests": [
-        "77efefe7-bcb4-4439-8074-8f6ea3fcf485"
+        "77efefe7-bcb4-4439-8074-8f6ea3fcf485",
+        "7006bccf-0f0e-442f-883a-7ebaf7b11b19"
       ]
     }
   ],
