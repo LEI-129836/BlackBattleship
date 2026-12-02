@@ -19,6 +19,11 @@
     <dependency>
       <groupId>org.seleniumhq.selenium</groupId>
       <artifactId>selenium-java</artifactId>
+
+      <!-- TODO Tomás (129836): atualizar para 4.54.0. A 4.25.0 só traz suporte CDP até ao Chrome 129;
+           com o Chrome 157 aparecem os avisos "Unable to find CDP implementation matching 157".
+           A 4.54.0 inclui selenium-devtools v156–v158. Confirmar compatibilidade com a versão do Selenide (Parte 2). -->
+
       <version>4.25.0</version>
       <scope>test</scope>
     </dependency><dependency>
