@@ -1,0 +1,627 @@
+{
+  "id": "c8806120-a233-4ab1-9c1e-e13aa755d473",
+  "version": "2.0",
+  "name": "TestSuite_129868",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [
+    {
+      "id": "77efefe7-bcb4-4439-8074-8f6ea3fcf485",
+      "name": "UserStoryTest17",
+      "commands": [
+        {
+          "id": "98b06b3b-ce27-4125-8c2d-2095124c3fea",
+          "comment": "Abri página do jogo",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "246fed74-797e-4a9b-bc33-edeea80eb661",
+          "comment": "Defini tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1027x949",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "0b90d83e-ef11-4a25-9c45-62ffb751e649",
+          "comment": "Cliquei em Play vs Robot",
+          "command": "click",
+          "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+          "targets": [
+            [
+              "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+              "css:finder"
+            ],
+            [
+              "xpath=//app-juicy-button[2]/button/span[2]/span",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "9dc52e69-5dde-42cd-be76-0adbb11b45da",
+          "comment": "Esperei até 10 s pelo banner de cookies (se existir)",
+          "command": "executeAsyncScript",
+          "target": "const done = arguments[arguments.length - 1]; let tentativas = 0; const timer = setInterval(() => { const banner = document.querySelector('.fc-cta-consent'); if (banner !== null || ++tentativas >= 20) { clearInterval(timer); done(banner !== null); } }, 500);",
+          "targets": [],
+          "value": "temCookies"
+        },
+        {
+          "id": "8b97bf83-d539-47e9-aa8d-418d72e5a48f",
+          "comment": "Se o banner de cookies apareceu",
+          "command": "if",
+          "target": "${temCookies} === true",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "065a88b2-2999-4157-a4a4-e13972ed568e",
+          "comment": "Aceitei os cookies",
+          "command": "click",
+          "target": "css=.fc-cta-consent > .fc-button-label",
+          "targets": [
+            [
+              "css=.fc-cta-consent > .fc-button-label",
+              "css:finder"
+            ],
+            [
+              "xpath=//button/p",
+              "xpath:position"
+            ],
+            [
+              "xpath=//p[contains(.,'Consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "b2d10cc5-5765-4d91-bb36-5ee9f83762a6",
+          "comment": "Fim da aceitação dos cookies",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "789837e5-1462-4154-87f9-c17bd0d45319",
+          "comment": "Esperei que a janela do nickname (se existir) abra",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5111595b-08f1-4d6c-b504-78e8ea7cc2d3",
+          "comment": "Verifiquei se a janela do nickname está visível",
+          "command": "executeScript",
+          "target": "const e = document.querySelector('input.input-xl'); return e !== null && e.offsetParent !== null",
+          "targets": [],
+          "value": "pedeNickname"
+        },
+        {
+          "id": "c1121a93-74bc-4090-90c0-7e63c991a3e2",
+          "comment": "Se for pedido o nickname",
+          "command": "if",
+          "target": "${pedeNickname} === true",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3f5a63e5-a243-400d-a766-87ab1bfca2ac",
+          "comment": "Esperei que o campo do nickname fique editável",
+          "command": "waitForElementEditable",
+          "target": "css=.input-xl",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "6f4a335f-ebf1-4a90-83ed-11abee45f97c",
+          "comment": "Introduzi o nickname",
+          "command": "executeScript",
+          "target": "const e = document.querySelector('input.input-xl'); e.focus(); e.value = 'Player129868'; e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })); return e.value",
+          "targets": [],
+          "value": "valorEscrito"
+        },
+        {
+          "id": "d0464775-2260-44a9-9cf2-d27cf86a3dc8",
+          "comment": "Verifiquei que o texto ficou no campo",
+          "command": "assert",
+          "target": "valorEscrito",
+          "targets": [],
+          "value": "Player129868"
+        },
+        {
+          "id": "632bbf6d-574e-4fca-ae40-a97c6ac850de",
+          "comment": "Confirmei o nickname e iniciei a partida",
+          "command": "click",
+          "target": "css=.p-3 > .btn",
+          "targets": [
+            [
+              "css=.p-3 > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=//button[@type='submit']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//footer/button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Continue')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "ad6166c6-3d82-4762-9a0a-4a7bce1438b0",
+          "comment": "Fim da definição do nickname",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "50daf26b-19d3-4215-8ab3-66b4d04f4459",
+          "comment": "Esperei que a partida contra o robot comece",
+          "command": "waitForElementVisible",
+          "target": "xpath=//button[contains(.,'Abort game')]",
+          "targets": [],
+          "value": "20000"
+        },
+        {
+          "id": "6ef793cb-6075-4a14-a387-f2ef9a32247d",
+          "comment": "Cliquei em desistir",
+          "command": "click",
+          "target": "xpath=//button[contains(.,'Abort game')]",
+          "targets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=//span/button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Abort game')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "81fdf7d6-3d69-47a2-99cf-3d62d640f46a",
+          "comment": "Confirmei a desistência",
+          "command": "click",
+          "target": "css=.btn-danger",
+          "targets": [
+            [
+              "css=.btn-danger",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='button'])[4]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp1']/div/div/app-confirm-leave-dialog/app-dialog-layout/div/footer/button[2]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//footer/button[2]",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "f8f1fe08-ac99-46b2-954a-beb48ee1ae76",
+          "comment": "Cliquei em jogar novamente contra o robot",
+          "command": "click",
+          "target": "css=.w-100:nth-child(2) > .btn > .front",
+          "targets": [
+            [
+              "css=.w-100:nth-child(2) > .btn > .front",
+              "css:finder"
+            ],
+            [
+              "xpath=//app-juicy-button[2]/button/span[2]",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "7006bccf-0f0e-442f-883a-7ebaf7b11b19",
+      "name": "UserStoryTest18",
+      "commands": [
+        {
+          "id": "d4203354-09cd-403e-b77d-ede55aba3fe6",
+          "comment": "Abri a página do jogo",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "aa839576-a69c-4b6f-8c28-c77539180ffc",
+          "comment": "Defini o tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1280x1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "27bed1ef-a4fa-4209-a7c4-c0d44e88af27",
+          "comment": "Esperei até 10 s pelo banner de cookies (se existir)",
+          "command": "executeAsyncScript",
+          "target": "const done = arguments[arguments.length - 1]; let tentativas = 0; const timer = setInterval(() => { const banner = document.querySelector('.fc-cta-consent'); if (banner !== null || ++tentativas >= 20) { clearInterval(timer); done(banner !== null); } }, 500);",
+          "targets": [],
+          "value": "temCookies"
+        },
+        {
+          "id": "87dc8d26-9822-4916-a1be-dbaa496c4512",
+          "comment": "Se o banner de cookies apareceu",
+          "command": "if",
+          "target": "${temCookies} === true",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "318e7b57-46e2-4fc7-ae86-b98f8287fabe",
+          "comment": "Aceitei os cookies",
+          "command": "click",
+          "target": "css=.fc-cta-consent > .fc-button-label",
+          "targets": [
+            [
+              "css=.fc-cta-consent > .fc-button-label",
+              "css:finder"
+            ],
+            [
+              "xpath=//p[contains(.,'Consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "cc9806a0-dbd0-4211-87d3-ce1ad0bc573e",
+          "comment": "Fim da aceitação dos cookies",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "21f08ad7-99f2-4a54-a926-89c4635435f2",
+          "comment": "Abri a classificação diária completa (See all)",
+          "command": "click",
+          "target": "xpath=//a[contains(.,'See all')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'See all')]",
+              "xpath:innerText"
+            ],
+            [
+              "css=.btn-link[href^='/en/t/']",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "f546e814-d219-433d-a5aa-aa7e62cc6ec6",
+          "comment": "Esperei que a tabela de classificação diária seja apresentada",
+          "command": "waitForElementVisible",
+          "target": "css=table",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "0f1121c9-bfc5-44d1-b80e-4d797b1df6f1",
+          "comment": "Voltei à página do jogo",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "a13a7c2a-cf89-4958-bb42-427b6c34087f",
+          "comment": "Cliquei em Learn more no cartão RANKA para abrir o ranking global",
+          "command": "click",
+          "target": "xpath=//a[contains(.,'Learn more') and contains(@href,'ranka')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'Learn more') and contains(@href,'ranka')]",
+              "xpath:innerText"
+            ],
+            [
+              "css=a[href='/en/blog/ranka'].fw-normal",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "5bf36862-7072-41b4-b753-4d814d4811d4",
+          "comment": "Verifiquei o título RANKA da página do ranking global",
+          "command": "verifyText",
+          "target": "css=h1",
+          "targets": [],
+          "value": "RANKA"
+        }
+      ]
+    },
+    {
+      "id": "99a70b23-5301-4f71-b7b8-aa4e112f84d4",
+      "name": "UserStoryTest19",
+      "commands": [
+        {
+          "id": "b4afdd9a-e6d2-4aec-a9e9-cadce0d1fadb",
+          "comment": "Abri a página do jogo",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d0d2106d-9689-4a4c-8123-4d090abd491c",
+          "comment": "Defini o tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1280x1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e3cab7f3-bb9d-403c-95f3-4630a50f5558",
+          "comment": "Esperei até 10 s pelo banner de cookies (se existir)",
+          "command": "executeAsyncScript",
+          "target": "const done = arguments[arguments.length - 1]; let tentativas = 0; const timer = setInterval(() => { const banner = document.querySelector('.fc-cta-consent'); if (banner !== null || ++tentativas >= 20) { clearInterval(timer); done(banner !== null); } }, 500);",
+          "targets": [],
+          "value": "temCookies"
+        },
+        {
+          "id": "01c6b4fd-6ba9-481a-ae69-d86e2c0e23d5",
+          "comment": "Se o banner de cookies apareceu",
+          "command": "if",
+          "target": "${temCookies} === true",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "028f89f2-2cf7-4481-a4a1-b043c24d9d9d",
+          "comment": "Aceitei os cookies",
+          "command": "click",
+          "target": "css=.fc-cta-consent > .fc-button-label",
+          "targets": [
+            [
+              "css=.fc-cta-consent > .fc-button-label",
+              "css:finder"
+            ],
+            [
+              "xpath=//p[contains(.,'Consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "f4a2e9a0-393a-4c20-93e8-1731a9265153",
+          "comment": "Fim da aceitação dos cookies",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1e165116-5f60-4477-93b3-47a30719ec09",
+          "comment": "Abri o torneio diário (See all)",
+          "command": "click",
+          "target": "xpath=//a[contains(.,'See all')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'See all')]",
+              "xpath:innerText"
+            ],
+            [
+              "css=.btn-link[href^='/en/t/']",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "1a452379-25d2-41de-b573-c99498c07e3c",
+          "comment": "Esperei que o nome do torneio diário seja apresentado",
+          "command": "waitForElementVisible",
+          "target": "css=h1.tvh__name",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "8151b661-cd57-414b-8b05-770fc2bba0cc",
+          "comment": "Abri o separador Matches (partidas do torneio)",
+          "command": "click",
+          "target": "xpath=//a[contains(@class,'mdc-tab') and contains(.,'Matches')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'Matches')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "2d77e35e-e835-4509-813d-6192b8a1a786",
+          "comment": "Abri o separador Participants (participantes do torneio)",
+          "command": "click",
+          "target": "xpath=//a[contains(@class,'mdc-tab') and contains(.,'Participants')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'Participants')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "d74d746b-54d0-4718-9d28-53322619b323",
+      "name": "UserStoryTest20",
+      "commands": [
+        {
+          "id": "1fbd274e-0076-403d-9c5e-b9e0d09ccc96",
+          "comment": "Abri a página do jogo",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7a59d6f9-5465-47b6-b61a-2e774b9e299e",
+          "comment": "Defini o tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1280x1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c24bb8aa-38df-4051-abdb-99787476d01b",
+          "comment": "Esperei até 10 s pelo banner de cookies (se existir)",
+          "command": "executeAsyncScript",
+          "target": "const done = arguments[arguments.length - 1]; let tentativas = 0; const timer = setInterval(() => { const banner = document.querySelector('.fc-cta-consent'); if (banner !== null || ++tentativas >= 20) { clearInterval(timer); done(banner !== null); } }, 500);",
+          "targets": [],
+          "value": "temCookies"
+        },
+        {
+          "id": "1e6c506a-c603-48da-af3d-271c3ba694c0",
+          "comment": "Se o banner de cookies apareceu",
+          "command": "if",
+          "target": "${temCookies} === true",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "0aa43d54-0c16-4b4c-94e1-aeeb3a27f19d",
+          "comment": "Aceitei os cookies",
+          "command": "click",
+          "target": "css=.fc-cta-consent > .fc-button-label",
+          "targets": [
+            [
+              "css=.fc-cta-consent > .fc-button-label",
+              "css:finder"
+            ],
+            [
+              "xpath=//p[contains(.,'Consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "f0f0e06f-78b3-4987-9897-e9a054fd8057",
+          "comment": "Fim da aceitação dos cookies",
+          "command": "end",
+          "target": "",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c599c57d-de67-43c7-9e1e-e1fd1fa71c6f",
+          "comment": "Cliquei em Create tournament",
+          "command": "click",
+          "target": "xpath=//a[contains(.,'Create tournament') and contains(@href,'game=Battleships')]",
+          "targets": [
+            [
+              "xpath=//a[contains(.,'Create tournament') and contains(@href,'game=Battleships')]",
+              "xpath:innerText"
+            ],
+            [
+              "css=a[href='/en/t/create-tournament?game=Battleships']",
+              "css:finder"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "9cdd9ede-eb6c-4274-920a-bc317cd558e4",
+          "comment": "Esperei que o campo do nome do torneio fique editável",
+          "command": "waitForElementEditable",
+          "target": "id=tf-name",
+          "targets": [],
+          "value": "15000"
+        },
+        {
+          "id": "508cd7c3-750d-4583-864f-d9d1d1298754",
+          "comment": "Introduzi o nome do torneio privado",
+          "command": "executeScript",
+          "target": "const e = document.querySelector('#tf-name'); e.focus(); e.value = 'Torneio ES 129868'; e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })); return e.value",
+          "targets": [],
+          "value": "valorEscrito"
+        },
+        {
+          "id": "864907a7-661f-4797-9bb6-254510d0bb83",
+          "comment": "Verifiquei que o texto ficou no campo",
+          "command": "assert",
+          "target": "valorEscrito",
+          "targets": [],
+          "value": "Torneio ES 129868"
+        },
+        {
+          "id": "387666c8-b9c8-4eb9-8088-27f244b2109e",
+          "comment": "Escolhi o formato Bracket (eliminatórias)",
+          "command": "click",
+          "target": "xpath=//input[@value='bracket']/ancestor::label",
+          "targets": [
+            [
+              "xpath=//label[contains(.,'Bracket')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "36711653-e9fb-4ff4-a5a8-96db17cf99b0",
+          "comment": "Verifiquei que o botão Create and share está disponível (não submetido para não criar um torneio real)",
+          "command": "verifyElementPresent",
+          "target": "xpath=//button[contains(.,'Create and share')]",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "288cf57e-7cfa-4d82-9fb1-296c27d8bb06",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "77efefe7-bcb4-4439-8074-8f6ea3fcf485",
+        "7006bccf-0f0e-442f-883a-7ebaf7b11b19",
+        "99a70b23-5301-4f71-b7b8-aa4e112f84d4",
+        "d74d746b-54d0-4718-9d28-53322619b323"
+      ]
+    }
+  ],
+  "urls": [
+    "https://papergames.io/en/battleship"
+  ],
+  "plugins": []
+}
