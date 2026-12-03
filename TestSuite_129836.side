@@ -1,0 +1,262 @@
+{
+  "id": "5780d93b-c65d-4dec-8153-b6800e4f7e2d",
+  "version": "2.0",
+  "name": "TesteSuite129836",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "a05ad3aa-894d-4f68-bc52-192c4763baa1",
+    "name": "UserStoryTest4",
+    "commands": [{
+      "id": "f5c09a13-f217-42a8-bfb0-5d23b5941a74",
+      "comment": "Aceder à página inicial do jogo",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "68a4c487-0e2d-4025-842b-f81a400f1638",
+      "comment": "\tDefinir as dimensões da janela",
+      "command": "setWindowSize",
+      "target": "945x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "543c1f6d-6002-4677-bb95-fd078c44de40",
+      "comment": "Escolher jogo batalha naval",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Battleship']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c341e9a9-9887-4fec-94a2-930f045d32f3",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.d-flex:nth-child(2) > app-header-nav .flex-shrink-0 .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.d-flex:nth-child(2) > app-header-nav .flex-shrink-0 .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//div[2]/app-header-nav/mat-toolbar/app-settings-menu/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "daa0b073-7e59-481a-81b0-1e1944172c27",
+      "comment": "Abrir as definições gerais",
+      "command": "click",
+      "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//div[2]/app-header-nav/mat-toolbar/app-settings-menu/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f8ae7ce8-a5c2-46d3-a9a7-0aa7a9ef86e3",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.d-flex:nth-child(2) > app-header-nav .flex-shrink-0 .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.d-flex:nth-child(2) > app-header-nav .flex-shrink-0 .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//div[2]/app-header-nav/mat-toolbar/app-settings-menu/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "15d8dd88-a802-4aaf-9532-47b12b77c38b",
+      "comment": "Desativar o som do jogo",
+      "command": "click",
+      "target": "css=#settings-music-button .mdc-switch__icons",
+      "targets": [
+        ["css=#settings-music-button .mdc-switch__icons", "css:finder"],
+        ["xpath=//button[@id='settings-music-button']/span[2]/span/span[3]", "xpath:idRelative"],
+        ["xpath=//div[2]/mat-slide-toggle/div/button/span[2]/span/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3f96330d-aeff-4005-a04a-785996d33a0a",
+      "comment": "Ativar o som do jogo",
+      "command": "click",
+      "target": "css=#settings-music-button .mdc-switch__ripple",
+      "targets": [
+        ["css=#settings-music-button .mdc-switch__ripple", "css:finder"],
+        ["xpath=//button[@id='settings-music-button']/span[2]/span/span[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/mat-slide-toggle/div/button/span[2]/span/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4a7ab7ff-b4ac-48c2-8100-18f009027249",
+      "comment": "Desativar o som do jogo",
+      "command": "click",
+      "target": "css=#settings-music-button .mdc-switch__icons",
+      "targets": [
+        ["css=#settings-music-button .mdc-switch__icons", "css:finder"],
+        ["xpath=//button[@id='settings-music-button']/span[2]/span/span[3]", "xpath:idRelative"],
+        ["xpath=//div[2]/mat-slide-toggle/div/button/span[2]/span/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "12f68206-4ec3-42c4-a88d-366a935fc3c4",
+      "comment": "Fechar as definições gerais",
+      "command": "click",
+      "target": "css=#settings-music-button .mdc-switch__icons",
+      "targets": [
+        ["css=#settings-music-button .mdc-switch__icons", "css:finder"],
+        ["xpath=//button[@id='settings-music-button']/span[2]/span/span[3]", "xpath:idRelative"],
+        ["xpath=//div[2]/mat-slide-toggle/div/button/span[2]/span/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "9b2704c4-3c8e-4b01-9e6c-f5f195d77bf2",
+    "name": "UserStoryTest6",
+    "commands": [{
+      "id": "90c1aa99-2163-4df4-8153-5fc4c3fe0c5e",
+      "comment": "Aceder à página inicial do jogo",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "763e0c44-c1bf-4a44-926b-ecc6c228c322",
+      "comment": "Inicializar as dimensões da janela",
+      "command": "setWindowSize",
+      "target": "945x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "67464b93-3d84-4603-a4f3-509bd103ce56",
+      "comment": "",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Battleship']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4c269d3e-eee0-441c-a7d6-a7bed5dcbcef",
+      "comment": "Selecionar partida contra robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1c7850e1-690e-4cd7-9ca6-3fb706bae042",
+      "comment": "Introduzir o nickname",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "tomas"
+    }, {
+      "id": "44f06951-8d34-4aff-8d73-72e9aad68465",
+      "comment": "",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "60020a0b-1268-4ab8-8ecb-346b97e101b8",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "404e3caf-d817-4c25-b1e2-522c7b2cf24b",
+    "name": "UserStoryTest10",
+    "commands": [{
+      "id": "aaa10240-ae6a-4213-a0f2-cdc0e12431b3",
+      "comment": "Aceder à página inicial do jogo",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "914bf6ae-1666-4cff-a680-dd666b87da97",
+      "comment": "\tInicializar as dimensões da janela",
+      "command": "setWindowSize",
+      "target": "945x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6357a34e-7b99-4341-9c96-172debf51c57",
+      "comment": "\tIniciar partida contra robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "4e0b9109-2b51-485b-8875-dc5a6f77c27b",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "5ffdf5be-e325-43ef-8236-981757a2bcaf",
+      "comment": "Aceder à página inicial do jogo",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "409ebdc5-7e8a-43c2-9446-8a754e55f08a",
+      "comment": "Inicializar as dimensões da janela",
+      "command": "setWindowSize",
+      "target": "945x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e1426642-b72d-4fd8-9c5a-524099daead4",
+      "comment": "Iniciar partida contra robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "168db761-56f6-41e1-9d8e-55f1b3132260",
+      "comment": "\tDisparar míssil contra o tabuleiro adversário",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "b984ea71-36cf-4167-97eb-37432d4930bc",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
