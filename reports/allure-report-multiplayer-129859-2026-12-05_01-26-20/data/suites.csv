@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","16819","US8 — O convidado entra na sala através do link","","2026-12-05","passed","2026-12-05","","iscteiul.ista.blackbattleship.multiplayer.tests.MultiplayerTest","iscteiul.ista.blackbattleship.multiplayer.tests.MultiplayerTest","joinRoomByInviteLink"
+"","6937","US7 — Play with a friend gera um link de convite","","2026-12-05","passed","2026-12-05","","iscteiul.ista.blackbattleship.multiplayer.tests.MultiplayerTest","iscteiul.ista.blackbattleship.multiplayer.tests.MultiplayerTest","createInviteLink"
+"","7824","US16 — Enviar uma mensagem no chat da sala","","2026-12-05","passed","2026-12-05","","iscteiul.ista.blackbattleship.multiplayer.tests.MultiplayerTest","iscteiul.ista.blackbattleship.multiplayer.tests.MultiplayerTest","sendChatMessage"
+"","5315","US9 — Play online começa a procurar um adversário","","2026-12-05","passed","2026-12-05","","iscteiul.ista.blackbattleship.multiplayer.tests.MultiplayerTest","iscteiul.ista.blackbattleship.multiplayer.tests.MultiplayerTest","playOnlineStartsMatchmaking"
