@@ -1,6 +1,6 @@
 # BlackBattleship — Testes de Caixa-Preta / Aceitação
 
-> **Vídeo de demonstração (Parte 2):** https://youtu.be/CRvuTSQje-Q
+> **Vídeo de demonstração (Parte 2):** https://youtu.be/XpIFvEURh9w
 
 Projeto desenvolvido no âmbito da **Ficha Laboratorial nº 5** de **Engenharia de Software** (ISCTE-IUL — 2026/2027).
 
